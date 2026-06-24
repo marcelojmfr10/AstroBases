@@ -1,18 +1,19 @@
 ---
-import MainLayout from "../layouts/MainLayout.astro"
+import MainLayout from "../layouts/MainLayout.astro";
 
 // server only
-const name = 'Marcelo Fuentes'
+const name = "Marcelo Fuentes";
 ---
 
 <MainLayout title="Home page">
-		<h1>{name}</h1>
-		<p>Momento actual: {new Date().toLocaleTimeString()}</p>
-		<p id="current-time">Momento actual real: </p>
+  <h1>{name}</h1>
+  <p>Momento actual: {new Date().toLocaleTimeString()}</p>
+  <p id="current-time">Momento actual real:</p>
 
-		<script>
-			const currentTimeParagraph = document.querySelector('#current-time') as HTMLParagraphElement;
-			currentTimeParagraph.innerText = `Momento actual real: ${new Date().toLocaleTimeString()}`
-			
-		</script>
+  <script>
+    const currentTimeParagraph = document.querySelector(
+      "#current-time",
+    ) as HTMLParagraphElement;
+    currentTimeParagraph.innerText = `Momento actual real: ${new Date().toLocaleTimeString()}`;
+  </script>
 </MainLayout>
